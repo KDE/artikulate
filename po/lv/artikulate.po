@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the artikulate package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: artikulate\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2025-08-19 12:04+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -100,7 +101,7 @@ msgstr "Spāņu"
 #, kde-format
 msgctxt "@item:inlistbox unknown learning goal"
 msgid "unknown"
-msgstr "nezināma"
+msgstr "nezināms"
 
 #: liblearnerprofile/src/models/learninggoalmodel.cpp:212
 #, kde-format
@@ -127,7 +128,7 @@ msgstr "Nederīga datubāzes versija „%1“."
 #: src/artikulate.kcfg:13
 #, kde-format
 msgid "If true, the main menu bar is shown."
-msgstr "Ja patiess, tiek parādīta galvenā izvēlne."
+msgstr "Ja patiess, tiek parādīta galvenā izvēļņu josla."
 
 #. i18n: ectx: label, entry (UseCourseRepository), group (artikulate)
 #: src/artikulate.kcfg:17
@@ -135,8 +136,7 @@ msgstr "Ja patiess, tiek parādīta galvenā izvēlne."
 msgid ""
 "If enabled, course files are only read from the local contributor repository"
 msgstr ""
-"Ja ieslēgts, apmācību datnes nolasa tikai no vietējās satura veidotāju "
-"krātuves"
+"Ja ieslēgts, kursu datnes nolasa tikai no vietējās satura veidotāju krātuves"
 
 #. i18n: ectx: label, entry (CourseRepositoryPath), group (artikulate)
 #: src/artikulate.kcfg:21
@@ -175,8 +175,8 @@ msgid ""
 "Set either to 'qtmultimediabackend' or 'qtgstreamerbackend', selected on "
 "runtime if available."
 msgstr ""
-"Izvēlieties starp „qtmultimediabackend“ un „qtgstreamerbackend“. Ja "
-"pieejams, atlasiet izpildlaikā."
+"Iestatiet „qtmultimediabackend“ vai „qtgstreamerbackend“; ja pieejams, tas "
+"tiek izvēlēts izpildlaikā."
 
 #: src/core/resources/editablecourseresource.cpp:266
 #, kde-format
@@ -199,13 +199,13 @@ msgstr "„Artikulate“ izrunas trenēšanas programma"
 #, kde-format
 msgctxt "@info:credit"
 msgid "(c) 2013-2022 The Artikulate Developers"
-msgstr "(c) 2013—2022 „Artikulate“ izstrādātāji"
+msgstr "(c) 2013–2022 „Artikulate“ izstrādātāji"
 
 #: src/main.cpp:34
 #, kde-format
 msgctxt "@title Short program description"
 msgid "Train your pronunciation in a foreign language."
-msgstr "Trenējiet savu svešvalodas izrunu"
+msgstr "Trenējiet savu svešvalodas izrunu."
 
 #: src/main.cpp:37 src/main_editor.cpp:30
 #, kde-format
@@ -277,7 +277,7 @@ msgstr "„Artikulate“ kursu redaktors"
 #, kde-format
 msgctxt "@info:credit"
 msgid "(c) 2013-2025 The Artikulate Developers"
-msgstr "(c) 2013—2025 „Artikulate“ izstrādātāji"
+msgstr "(c) 2013–2025 „Artikulate“ izstrādātāji"
 
 #: src/main_editor.cpp:28
 #, kde-format
@@ -673,7 +673,7 @@ msgstr "Notīrīt attēlu"
 #: src/org/kde/artikulate/ProfileUserItem.qml:120
 #, kde-format
 msgid "Done"
-msgstr "Pabeigts"
+msgstr "Gatavs"
 
 #: src/org/kde/artikulate/ProfileUserItem.qml:158
 #, kde-format
@@ -739,12 +739,12 @@ msgstr "Atskaņot oriģinālu"
 #: src/org/kde/artikulate/TrainingPage.qml:149
 #, kde-format
 msgid "Record yourself"
-msgstr "Ierakstīt sevi"
+msgstr "Ierakstīt savu izrunu"
 
 #: src/org/kde/artikulate/TrainingPage.qml:157
 #, kde-format
 msgid "Play yourself"
-msgstr "Atskaņot sevi"
+msgstr "Atskaņot savu ierakstu"
 
 #: src/org/kde/artikulate/UnitEditor.qml:18
 #, kde-format
@@ -760,7 +760,7 @@ msgstr "Vienība"
 #: src/org/kde/artikulate/WelcomePage.qml:14
 #, kde-format
 msgid "Welcome to Artikulate"
-msgstr "Laipni lūgti „Artikulate“"
+msgstr "Laipni lūdzam „Artikulate“"
 
 #: src/org/kde/artikulate/WelcomePage.qml:59
 #, kde-format
